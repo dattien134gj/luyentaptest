@@ -25,8 +25,12 @@ class XeServicesTest {
     assertTrue(services.editXe(new Xe("XE01","VIN","VIN",2020,101)));
     }
     @Test
-    public void HL_bien499(){
-    assertTrue(services.editXe(new Xe("XE01","VIN","VIN",2020,499)));
+    public void HL_bien4999(){
+    assertTrue(services.editXe(new Xe("XE01","VIN","VIN",2020,4999)));
+    }
+    @Test
+    public void HL_bien5000(){
+    assertTrue(services.editXe(new Xe("XE01","VIN","VIN",2020,5000)));
     }
     @Test
     public void HL_makototan(){
@@ -46,8 +50,8 @@ class XeServicesTest {
     }
 
     @Test
-    public void KHL_bien501(){
-    assertThrows(IllegalArgumentException.class, () -> services.editXe(new Xe("XE01","VIN","VIN",2020,501)));
+    public void KHL_bien5001(){
+    assertThrows(IllegalArgumentException.class, () -> services.editXe(new Xe("XE01","VIN","VIN",2020,5001)));
     }
     @Test
     public void KHL_bien99(){

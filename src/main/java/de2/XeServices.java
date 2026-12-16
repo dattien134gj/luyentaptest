@@ -18,7 +18,7 @@ public class XeServices {
            xe.getTenXe() == null || xe.getTenXe().trim().isEmpty()){
            throw  new IllegalArgumentException("ko dc  null");
        }
-       if (xe.getGiaBan() < 100 || xe.getGiaBan() > 500){
+       if (xe.getGiaBan() < 100 || xe.getGiaBan() > 5000){
            throw  new IllegalArgumentException("ko dc  null");
        }
        for (Xe pt : xeList){
@@ -28,8 +28,8 @@ public class XeServices {
                pt.setHangXe(xe.getHangXe());
                return true;
            }
-           throw  new IllegalArgumentException("ma " + pt.getMaXe() + " ko ton tai");
        }
-       return true;
+        throw  new IllegalArgumentException("Ma xe " + xe.getMaXe() + " khong ton tai");
     }
+
 }
